@@ -1,0 +1,56 @@
+.contact{
+    padding-top: var(--padding);
+    color: white;
+}
+.contact .container{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-gap:130px;
+}
+.contact .card{
+    background-color: var(--card-color);
+    text-align: center;
+    border-radius: 10px;
+    padding: 15px;
+    transition: .4s;
+    margin-bottom: 20px;
+}
+.contact .card:hover{
+    background-color: var(--card-color-hover);
+}
+.contact .card .icon{
+    font-size: 20px;
+}
+.contact .card h4{
+    margin: 5px 0;
+}
+.contact .card a{
+    margin-top: 15px;
+    color: var(--main-color);
+    display: block;
+}
+.contact input,textarea{
+    width: 100%;
+    background-color: black;
+    border: 1px solid var(--main-color);
+    outline: none;
+    border-radius: 10px;
+    height: 50px;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    caret-color: var(--main-color);
+    color: white;
+}
+.contact textarea{
+    height: 150px;
+    resize: none;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+@media(max-width:700px){
+    .contact .container{
+        grid-template-columns: 1fr;
+        grid-gap:30px;
+        text-align: center;
+    }
+}

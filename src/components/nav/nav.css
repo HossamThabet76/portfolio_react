@@ -1,0 +1,26 @@
+nav{
+    display: flex;
+    gap: 20px;
+    background-color: var(--card-color);
+    padding: 10px;
+    border-radius: 25px;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+nav a{
+    color: white;
+    font-size: 18px;
+    display: flex;
+    padding: 10px;
+}
+nav a:hover{
+    color: black;
+}
+nav .active{
+    background-color: var(--main-color);
+    border-radius: 50%;
+    color: black;
+}

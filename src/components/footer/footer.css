@@ -1,0 +1,45 @@
+footer{
+    background-color: var(--card-color);
+    margin-top: var(--padding);
+    color: white;
+    text-align: center;
+    padding: 40px 0 80px 0;
+}
+footer ul{
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+    gap: 15px;
+}
+footer ul a{
+    color: var(--main-color);
+    transition:.4s;
+}
+footer ul a:hover{
+    color: var(--alt-color);
+}
+footer span{
+    color: var(--main-color);
+}
+footer .icons{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 25px 0;
+}
+footer .icons a{
+    color: white;
+    background-color: black;
+    padding: 12px 15px;
+    border-radius: 10px;
+    display: flex;
+    transition: .4s;
+}
+footer .icons a:hover{
+    background-color: var(--card-color);
+}
+@media(max-width:460px){
+    footer ul{
+        flex-direction: column;
+    }
+}

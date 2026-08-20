@@ -1,0 +1,65 @@
+.home{
+    text-align: center;
+    height: 90vh;
+    padding-top: 40px;
+    position: relative;
+}
+.home .info{
+    color: white;
+}
+.home .info h1{
+    margin: .1em 0;
+}
+.home .info h3:last-child{
+    color: #ccc;
+}
+.home .buttons{
+    margin: 3em 0;
+}
+.home .btn,.home .btn-alt{
+    margin: 0 1em;
+}
+.home .image{
+    width: 16em;
+    height: 22em;
+    margin: auto;
+    background-image: linear-gradient(var(--main-color) ,black);
+    border-radius: 10em 10em 0 0;
+    overflow: hidden;
+}
+.home .image img{
+    width: 100%;
+    padding-top: 4em;
+}
+.home .scroll{
+    position: absolute;
+    right: 0;
+    bottom: 4em;
+    transform: rotate(90deg);
+    color: var(--main-color);
+    transition: .4s;
+}
+.home .scroll:hover{
+    color: var(--alt-color);
+}
+.home .icons{
+    position: absolute;
+    left: 2em;
+    bottom: 2em;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.home .icons a{
+    font-size: 1em;
+    color: var(--main-color);
+    transition: .4s;
+}
+.home .icons a:hover{
+    color: var(--alt-color);
+}
+@media(max-width:770px){
+    .home .icons,.home .scroll{
+        display: none;
+    }
+}
